@@ -4,7 +4,10 @@ import { StyleSheet, Text, View } from 'react-native';
 export default function App() {
   return (
     <View style={styles.container}>
-      <Text>Open up App.tsx to start working on your app!</Text>
+      <Text style={styles.title}>Halo semuanya</Text>
+      <Text>Selamat datang di aplikasi React Native</Text>
+      <Text>Ini adalah contoh aplikasi sederhana</Text>
+      <Text>Semoga bermanfaat!</Text>
       <StatusBar style="auto" />
     </View>
   );
@@ -13,8 +16,11 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#fff',
+    backgroundColor: '#ff0000ff',
     alignItems: 'center',
     justifyContent: 'center',
   },
+  title: {
+    color: 'green'
+  }
 });
